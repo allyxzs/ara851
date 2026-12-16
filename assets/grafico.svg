@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+<rect width="720" height="360" fill="#17151c"/>
+<text x="36" y="40" font-family="monospace" font-size="18" fill="#e8e2d4">ARA 851 · razão de luz por esquema (paradas)</text>
+<text x="36" y="86" font-family="monospace" font-size="14" fill="#e8e2d4">Rembrandt</text>
+<rect x="300" y="70" width="260" height="24" fill="#f5d67b"/>
+<text x="612" y="86" font-family="monospace" font-size="14" fill="#e8e2d4">4:1</text>
+<text x="36" y="138" font-family="monospace" font-size="14" fill="#e8e2d4">Butterfly (Paramount)</text>
+<rect x="300" y="122" width="130" height="24" fill="#f5d67b"/>
+<text x="612" y="138" font-family="monospace" font-size="14" fill="#e8e2d4">2:1</text>
+<text x="36" y="190" font-family="monospace" font-size="14" fill="#e8e2d4">Split</text>
+<rect x="300" y="174" width="390" height="24" fill="#f5d67b"/>
+<text x="612" y="190" font-family="monospace" font-size="14" fill="#e8e2d4">8:1</text>
+<text x="36" y="242" font-family="monospace" font-size="14" fill="#e8e2d4">Loop</text>
+<rect x="300" y="226" width="208" height="24" fill="#f5d67b"/>
+<text x="612" y="242" font-family="monospace" font-size="14" fill="#e8e2d4">3:1</text>
+<text x="36" y="294" font-family="monospace" font-size="14" fill="#e8e2d4">Contraluz / rim</text>
+<rect x="170" y="278" width="130" height="24" fill="#f5d67b"/>
+<text x="612" y="294" font-family="monospace" font-size="14" fill="#e8e2d4">1:2 (fundo mais claro)</text>
+<line x1="300" y1="60" x2="300" y2="330" stroke="#8f96a3"/>
+<text x="36" y="348" font-family="monospace" font-size="12" fill="#8f96a3">à esquerda do eixo: fundo mais claro que o rosto (contraluz)</text>
+</svg>
